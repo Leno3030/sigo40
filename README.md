@@ -26,6 +26,6 @@ gradle runBlockchain  # cadena de 3 actas y detección de alteración
 Para probar entre dos PC: `gradle runParte --args="192.168.10.5"`.
 
 ## Integrantes
-- A – Analista de redes: 
+- A – Analista de redes: Jhon Aronés Avalos
 - B – Desarrollador de comunicaciones: 
 - C – Arquitecto de algoritmos: 
